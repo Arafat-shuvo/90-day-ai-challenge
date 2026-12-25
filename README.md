@@ -8,7 +8,7 @@ Python first, then Machine Learning, then Deep Learning with PyTorch, with a foc
 |---|---|---|
 | 1 | 1–20 | Python |
 | 2 | 21–55 | Machine Learning (concepts + 20 models) |
-| 3 | 56–90 | Deep Learning with PyTorch (history, ANN, CNN + 20 models) |
+| 3 | 56–90 | Deep Learning with PyTorch (history, ANN + 20 models) |
 
 ## Phase 1: Python (Days 1–20)
 
@@ -88,40 +88,43 @@ Python first, then Machine Learning, then Deep Learning with PyTorch, with a foc
 
 ### Computer Vision (Days 60–80)
 
-**CNNs**
+**Image classification**
 
-- [ ] 3. Simple CNN from scratch
-- [ ] 4. LeNet-5
-- [ ] 5. AlexNet
-- [ ] 6. VGG16
-- [ ] 7. GoogLeNet
-- [ ] 8. ResNet
-- [ ] 9. DenseNet
-- [ ] 10. MobileNet
-- [ ] 11. EfficientNet
+- [ ] 3. LeNet-5
+- [ ] 4. AlexNet
+- [ ] 5. VGG16
+- [ ] 6. GoogLeNet
+- [ ] 7. ResNet
+- [ ] 8. DenseNet
+- [ ] 9. MobileNet
+- [ ] 10. EfficientNet
 
 **Segmentation and detection**
 
-- [ ] 12. U-Net (segmentation)
-- [ ] 13. YOLO (object detection)
+- [ ] 11. U-Net (segmentation)
+- [ ] 12. YOLO (object detection)
 
 **Vision Transformers**
 
-- [ ] 14. Vision Transformer (ViT)
-- [ ] 15. Swin Transformer
-- [ ] 16. DETR (object detection)
+- [ ] 13. Vision Transformer (ViT)
+- [ ] 14. Swin Transformer
+- [ ] 15. DETR (object detection)
 
 ### Sequences and Language (Days 81–86)
 
-- [ ] 17. LSTM
-- [ ] 18. Transformer
-- [ ] 19. BERT
-- [ ] 20. GPT (small version)
+- [ ] 16. LSTM
+- [ ] 17. Transformer
+- [ ] 18. BERT
+- [ ] 19. GPT (small version)
 
-### Capstone (Days 87–90)
+### Generative (Day 87)
+
+- [ ] 20. Autoencoder
+
+### Capstone (Days 88–90)
 
 - [ ] Computer vision final project and write-up
-- [ ] Bonus if time allows: RNN, GRU, Autoencoder, GAN, Diffusion
+- [ ] Bonus if time allows: RNN, GRU, GAN, Diffusion
 
 ## How each model is done
 

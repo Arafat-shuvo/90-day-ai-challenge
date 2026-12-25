@@ -1,6 +1,6 @@
 # 90-Day AI Challenge
 
-Python first, then Machine Learning, then Deep Learning with PyTorch. At least 20 ML models and 20 DL models in 90 days.
+Python first, then Machine Learning, then Deep Learning with PyTorch, with a focus on computer vision. At least 20 ML models and 20 DL models in 90 days.
 
 ## Roadmap
 
@@ -8,7 +8,7 @@ Python first, then Machine Learning, then Deep Learning with PyTorch. At least 2
 |---|---|---|
 | 1 | 1–20 | Python |
 | 2 | 21–55 | Machine Learning (20 models) |
-| 3 | 56–90 | Deep Learning with PyTorch (20 models) |
+| 3 | 56–90 | Deep Learning with PyTorch (20 models, computer vision focus) |
 
 ## Phase 1: Python (Days 1–20)
 
@@ -56,39 +56,47 @@ Basics covered along the way: preprocessing, train/test split, cross-validation,
 
 ## Phase 3: Deep Learning with PyTorch (Days 56–90)
 
-**Foundations (Days 56–60):** tensors, autograd, Dataset/DataLoader, training loop
+**Foundations (Days 56–59):** tensors, autograd, Dataset/DataLoader, training loop
 
 - [ ] 1. Perceptron
 - [ ] 2. Multilayer Perceptron
 
-**Computer vision (Days 61–72)**
+### Computer Vision (Days 60–80)
 
-- [ ] 3. LeNet-5
-- [ ] 4. AlexNet
-- [ ] 5. VGG16
-- [ ] 6. GoogLeNet
-- [ ] 7. ResNet
-- [ ] 8. DenseNet
-- [ ] 9. MobileNet
-- [ ] 10. EfficientNet
-- [ ] 11. U-Net
-- [ ] 12. YOLO
+**CNNs**
 
-**Sequences and Transformers (Days 73–82)**
+- [ ] 3. Simple CNN from scratch
+- [ ] 4. LeNet-5
+- [ ] 5. AlexNet
+- [ ] 6. VGG16
+- [ ] 7. GoogLeNet
+- [ ] 8. ResNet
+- [ ] 9. DenseNet
+- [ ] 10. MobileNet
+- [ ] 11. EfficientNet
 
-- [ ] 13. RNN
-- [ ] 14. LSTM
-- [ ] 15. GRU
-- [ ] 16. Seq2Seq with Attention
-- [ ] 17. Transformer
-- [ ] 18. BERT
-- [ ] 19. GPT (small version)
-- [ ] 20. Vision Transformer
+**Segmentation and detection**
 
-**Generative models and capstone (Days 83–90)**
+- [ ] 12. U-Net (segmentation)
+- [ ] 13. YOLO (object detection)
 
-- [ ] Bonus: Autoencoder, VAE, DCGAN, Diffusion
-- [ ] Final project and write-up
+**Vision Transformers**
+
+- [ ] 14. Vision Transformer (ViT)
+- [ ] 15. Swin Transformer
+- [ ] 16. DETR (object detection)
+
+### Sequences and Language (Days 81–86)
+
+- [ ] 17. LSTM
+- [ ] 18. Transformer
+- [ ] 19. BERT
+- [ ] 20. GPT (small version)
+
+### Capstone (Days 87–90)
+
+- [ ] Computer vision final project and write-up
+- [ ] Bonus if time allows: RNN, GRU, Autoencoder, GAN, Diffusion
 
 ## How each model is done
 
@@ -97,4 +105,4 @@ Basics covered along the way: preprocessing, train/test split, cross-validation,
 3. Train on a real dataset and record the results
 4. Write short notes and commit
 
-Large models (BERT, YOLO, EfficientNet and similar) may use pretrained weights with fine-tuning.
+Large models (BERT, YOLO, Swin, DETR and similar) may use pretrained weights with fine-tuning.

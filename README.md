@@ -7,8 +7,8 @@ Python first, then Machine Learning, then Deep Learning with PyTorch, with a foc
 | Phase | Days | Focus |
 |---|---|---|
 | 1 | 1–20 | Python |
-| 2 | 21–55 | Machine Learning (20 models) |
-| 3 | 56–90 | Deep Learning with PyTorch (20 models, computer vision focus) |
+| 2 | 21–55 | Machine Learning (concepts + 20 models) |
+| 3 | 56–90 | Deep Learning with PyTorch (history, ANN, CNN + 20 models) |
 
 ## Phase 1: Python (Days 1–20)
 
@@ -21,9 +21,28 @@ Python first, then Machine Learning, then Deep Learning with PyTorch, with a foc
 
 ## Phase 2: Machine Learning (Days 21–55)
 
-Basics covered along the way: preprocessing, train/test split, cross-validation, metrics, hyperparameter tuning.
+### Core concepts (learned alongside the models)
 
-**Regression and classification (Days 21–33)**
+**Types of ML**
+
+- [ ] Supervised, unsupervised, semi-supervised, self-supervised, reinforcement learning
+
+**Loss functions**
+
+- [ ] Regression: MSE, MAE, Huber
+- [ ] Classification: binary cross-entropy, categorical cross-entropy, hinge, focal
+
+**Encoding and preprocessing**
+
+- [ ] Label, ordinal, one-hot, target, frequency and binary encoding
+- [ ] Feature scaling, missing values, class imbalance
+
+**Training and evaluation**
+
+- [ ] Gradient descent, regularization, bias and variance
+- [ ] Train/test split, cross-validation, metrics, hyperparameter tuning
+
+### Regression and classification (Days 21–33)
 
 - [ ] 1. Linear Regression
 - [ ] 2. Ridge Regression
@@ -34,7 +53,7 @@ Basics covered along the way: preprocessing, train/test split, cross-validation,
 - [ ] 7. Support Vector Machine
 - [ ] 8. Decision Tree
 
-**Ensembles (Days 34–43)**
+### Ensembles (Days 34–43)
 
 - [ ] 9. Random Forest
 - [ ] 10. AdaBoost
@@ -43,7 +62,7 @@ Basics covered along the way: preprocessing, train/test split, cross-validation,
 - [ ] 13. LightGBM
 - [ ] 14. CatBoost
 
-**Unsupervised learning (Days 44–52)**
+### Unsupervised learning (Days 44–52)
 
 - [ ] 15. K-Means
 - [ ] 16. Hierarchical Clustering
@@ -56,10 +75,16 @@ Basics covered along the way: preprocessing, train/test split, cross-validation,
 
 ## Phase 3: Deep Learning with PyTorch (Days 56–90)
 
-**Foundations (Days 56–59):** tensors, autograd, Dataset/DataLoader, training loop
+### History and foundations (Days 56–59)
+
+- [ ] Historical models: McCulloch-Pitts neuron, ADALINE, Hopfield Network, Boltzmann Machine / RBM, Neocognitron
+- [ ] ANN basics: activation functions, forward pass, backpropagation, optimizers (SGD, Momentum, Adam)
+- [ ] PyTorch basics: tensors, autograd, Dataset/DataLoader, training loop
+
+**Artificial Neural Networks (ANN)**
 
 - [ ] 1. Perceptron
-- [ ] 2. Multilayer Perceptron
+- [ ] 2. Multilayer Perceptron (MLP)
 
 ### Computer Vision (Days 60–80)
 

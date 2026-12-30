@@ -11,6 +11,8 @@ A free, bootcamp-style challenge: Python first, then Machine Learning, then Deep
 | 1 | Python syntax | [day-01](day-01-python-syntax) |
 | 2 | Data types and type casting | [day-02](day-02-data-types) |
 | 3 | Conditions | [day-03](day-03-conditions) |
+| 4 | Loops | [day-04](day-04-loops) |
+| 5 | Functions | [day-05](day-05-functions) |
 
 ## How to follow
 

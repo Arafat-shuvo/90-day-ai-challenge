@@ -13,6 +13,7 @@ A free, bootcamp-style challenge: Python first, then Machine Learning, then Deep
 | 3 | Conditions | [day-03](day-03-conditions) |
 | 4 | Loops | [day-04](day-04-loops) |
 | 5 | Functions | [day-05](day-05-functions) |
+| 6 | Lists and tuples | [day-06](day-06-lists-tuples) |
 
 ## How to follow
 

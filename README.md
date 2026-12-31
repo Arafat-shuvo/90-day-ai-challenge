@@ -14,6 +14,7 @@ A free, bootcamp-style challenge: Python first, then Machine Learning, then Deep
 | 4 | Loops | [day-04](day-04-loops) |
 | 5 | Functions | [day-05](day-05-functions) |
 | 6 | Lists and tuples | [day-06](day-06-lists-tuples) |
+| 7 | Dictionaries and sets | [day-07](day-07-dicts-sets) |
 
 ## How to follow
 
